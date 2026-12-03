@@ -93,6 +93,7 @@ Every game script, who made it, and what other scripts can rely on.
 
 | What                                                                                                                                                                                                                                                                                              | Who  | Started    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ---------- |
+| Lantern light TEST (Vili): `LanternLight.cs` + `LanternLight.hlsl`, *copies* of the PS1 shader graphs in `Assets/Art/Shaders/Lantern/` (artists' originals untouched), only `Vili scene` uses them | Vili's Claude | 2026-12-03 |
 | Cutscenes (work plan week 3, 01.–04.12; GDD cutscenes 1–5). New scripts go in `Assets/Scripts/Cutscenes/`, built and tested in `Otto.unity` first. Plan: Unity Timeline (package already installed) moves a separate cutscene camera; small scripts by Otto hand control over and back with `PlayerMovement.SetControlEnabled` and fade the screen. Starting with cutscene 1 (cottage intro). Nothing goes into `MAIN SCENE` without asking Vili first. | Otto | 2026-12-01 |
 
 ## Shared conventions
