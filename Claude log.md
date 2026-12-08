@@ -100,6 +100,7 @@ Every game script, who made it, and what other scripts can rely on.
 | What                                                                                                                                                                                                                                                                                              | Who  | Started    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ---------- |
 | Cutscenes (work plan week 3, 01.–04.12; GDD cutscenes 1–5). New scripts go in `Assets/Scripts/Cutscenes/`, built and tested in `Otto.unity` first. Plan: Unity Timeline (package already installed) moves a separate cutscene camera; small scripts by Otto hand control over and back with `PlayerMovement.SetControlEnabled` and fade the screen. Starting with cutscene 1 (cottage intro). Nothing goes into `MAIN SCENE` without asking Vili first. | Otto | 2026-12-01 |
+| Wolf chase in `MAIN SCENE` (Vili's request 08.12): real wolf model (`wolf.fbx`) into `Enemy_Wolf.prefab`, 3 wolves that appear at `Wolf_START` and chase until `Wolf_END`. Vili's Claude edits `MAIN SCENE`, `Enemy_Wolf.prefab`, `WolfChase.cs`, `WolfChasePath.cs` now — **others please don't edit `MAIN SCENE` until this row is gone**. | Vili | 2026-12-08 |
 
 ## Shared conventions
 
