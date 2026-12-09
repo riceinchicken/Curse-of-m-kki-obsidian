@@ -9,9 +9,9 @@ Kaveri (GDD "Kaveri"): juttelee pelin alussa mökissä, kidnapataan (cutscene 2)
 | **Friend** | Elävä kaveri. Vedä sceneen. Sininen viiva pään korkeudella osoittaa katsomissuunnan. |
 | **FriendTalkZone** | Näkymätön laatikko, josta juttelu alkaa, kun pelaaja kävelee siihen. Scene-näkymässä se on oranssi. |
 | **Friend_Dead** | Kuollut kaveri alttarille. Pelkkä malli makuuasennossa, ei skriptiä. |
-| Friend_Model | Yhteinen malli. Kun oikea kaverin malli on valmis, vaihda se tähän, niin muutos näkyy kaikissa kolmessa. |
+| Model | Anttvan oikea kaverin malli (`kaveri.prefab`) on molempien prefabien lapsena nimellä `Model`. Uudemman mallin voi vaihtaa sen tilalle. |
 
-Malli on väliaikainen: kultistin malli ilman vihreitä mörkö-osia. Animaatiot (Idle, Walk) tulevat controllerista `AC_Friend`, joka on kopio kultistin controllerista. Kultistin omaan controlleriin ei siis kosketa.
+Malli on Anttvan oikea kaveri (9.12. alkaen; vanha väliaikainen `Friend_Model` jäi projektiin käyttämättömänä). Animaatiot (Idle, Walk) tulevat controllerista `AC_Friend`, joka on kopio kultistin controllerista; kaverilla on sama luuranko kuin kultistilla. Kultistin omaan controlleriin ei siis kosketa.
 
 ## Juttelun lisääminen
 
